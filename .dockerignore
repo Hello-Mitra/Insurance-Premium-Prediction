@@ -1,0 +1,9 @@
+projenv
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.git
+.gitignore
+*.pem
+docker_help.txt
